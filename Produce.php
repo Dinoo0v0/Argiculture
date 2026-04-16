@@ -84,7 +84,7 @@ if(isset($_GET[editid]))
 						        </tr>
 							    <tr>
 							      <td height="45" align="right">Produce  <font color="#FF0000">*</font></td>
-							      <td><input type="text" name="produce" id="produce" value="<?php echo $rsedit[produce]; ?>"></td>
+							      <td><input type="text" name="produce" id="produce" value="<?php echo htmlspecialchars($rsedit[produce]); ?>"></td>
 						        </tr>
 							    <tr>
 							      <td valign="top" align="right">Description</td>
